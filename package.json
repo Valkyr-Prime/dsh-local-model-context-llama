@@ -1,6 +1,6 @@
 {
   "name": "dsh-local-model-context-llama",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "type": "module",
   "description": "Pick a local model's context size in DSH: lists the models llama.app serves, each supported window with its estimated VRAM, and applies the choice to llama.app (presets, hot reload, unload) and to DSH's contextWindow.",
   "keywords": [
@@ -26,7 +26,7 @@
   },
   "icon": "./icon.svg",
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0-0",
+    "dsh": "^0.3.0-rc.2",
     "node": ">=20"
   },
   "exports": {

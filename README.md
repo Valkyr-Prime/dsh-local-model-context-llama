@@ -5,7 +5,7 @@
 A DeepSeek Harness plugin that lists the local models DSH points at (a llama.app router), shows each model's supported context sizes with an estimated VRAM cost, and applies the chosen window to llama.app's presets (hot reload + unload) and to DSH's own model table.
 
 - 插件页名称 / Settings page: **本地模型**（Local models）, under Settings → 本地模型
-- 兼容：DSH `>=0.2.2-rc.5 <0.3.0-0`
+- 兼容：DSH `^0.3.0-rc.2`（0.3.x；在 0.3.0-rc.2 上验证；0.2.x 请用 0.1.1）
 - 平台：Windows（`win32`）实测；自动发现依赖 Windows 上 llama.app 的配置目录，其它平台可用配置项手动指定
 - 许可证：MIT
 
@@ -20,7 +20,7 @@ A DeepSeek Harness plugin that lists the local models DSH points at (a llama.app
 
 ## 安装
 
-要求：dsh `0.2.2-rc.5` 或同系列更新版本、Windows、本机跑着 llama.app（默认 `http://127.0.0.1:9931`）。
+要求：dsh `0.3.0-rc.2` 或同系列（0.3.x）更新版本、Windows、本机跑着 llama.app（默认 `http://127.0.0.1:9931`）。0.2.x 的 DSH 请使用插件 0.1.1，0.2.0 起不再支持 0.2.x。
 
 **方式 1：从 GitHub 安装**（不需要 npm）
 
